@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX `units_representation_unique` ON `units` (`representation`);
