@@ -76,3 +76,5 @@ yarn-error.log
 
 # Ignore Gradle build output directory
 build
+android/app/release/
+android/app/app-keystore.jks
